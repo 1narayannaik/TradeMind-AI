@@ -13,7 +13,7 @@ export function Card({ children, className, as: Component = "div" }: CardProps) 
   return (
     <Component
       className={cn(
-        "rounded-xl border border-[#1e1e1e] bg-[#111111]",
+        "rounded-xl border border-[var(--border)] bg-[var(--surface)]",
         className
       )}
     >
@@ -29,7 +29,7 @@ type CardHeaderProps = {
 
 export function CardHeader({ children, className }: CardHeaderProps) {
   return (
-    <div className={cn("border-b border-[#1e1e1e] px-5 py-4", className)}>
+    <div className={cn("border-b border-[var(--border)] px-5 py-4", className)}>
       {children}
     </div>
   );
@@ -51,7 +51,7 @@ type CardFooterProps = {
 
 export function CardFooter({ children, className }: CardFooterProps) {
   return (
-    <div className={cn("border-t border-[#1e1e1e] px-5 py-3", className)}>
+    <div className={cn("border-t border-[var(--border)] px-5 py-3", className)}>
       {children}
     </div>
   );
